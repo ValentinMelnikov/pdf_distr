@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """
 Скрипт для сжатия PDF файлов.
 Использует Ghostscript для максимального сжатия.
@@ -15,6 +15,12 @@
     python compress_pdf.py input.pdf output.pdf --quality dpi200   # сжатие 200 DPI
     python compress_pdf.py input.pdf output.pdf --quality dpi250   # сжатие 250 DPI
     python compress_pdf.py input.pdf output.pdf --quality dpi295   # сжатие 295 DPI
+    python3 compress_pdf.py input.pdf output.pdf
+    python3 compress_pdf.py input.pdf output.pdf --quality screen   # максимальное сжатие (72 DPI)
+    python3 compress_pdf.py input.pdf output.pdf --quality ebook    # среднее сжатие (150 DPI)
+    python3 compress_pdf.py input.pdf output.pdf --quality dpi200   # сжатие 200 DPI
+    python3 compress_pdf.py input.pdf output.pdf --quality dpi250   # сжатие 250 DPI
+    python3 compress_pdf.py input.pdf output.pdf --quality dpi295   # сжатие 295 DPI
 """
 
 import subprocess
